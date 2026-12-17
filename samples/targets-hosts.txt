@@ -1,0 +1,3 @@
+# Live host checks (needs network).
+example.com:443
+httpbin.org:443

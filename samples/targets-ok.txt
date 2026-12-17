@@ -1,0 +1,2 @@
+# Healthy PEM only — should pass a 30-day threshold.
+pem:samples/ok.pem

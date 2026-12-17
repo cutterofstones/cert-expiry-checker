@@ -1,0 +1,2 @@
+certifi>=2024.0.0
+cryptography>=41.0.0

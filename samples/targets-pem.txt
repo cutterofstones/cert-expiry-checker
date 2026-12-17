@@ -1,0 +1,4 @@
+# Offline-friendly PEM targets (no network required).
+pem:samples/ok.pem
+pem:samples/expiring-soon.pem
+pem:samples/expired.pem
