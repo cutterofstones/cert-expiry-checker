@@ -92,4 +92,4 @@ echo $LASTEXITCODE
 
 ## Author
 
-Matthew Gray (`cutterofstones`) — built for learning and job applications.
+cutterofstones
